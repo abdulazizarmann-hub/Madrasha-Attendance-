@@ -1,0 +1,17 @@
+শুধু প্লে জামাত — মোবাইল দিয়ে APK বানানোর নিয়ম
+
+এই ZIP-টি Android APK নয়; এটি APK বানানোর Android প্রজেক্ট।
+
+মোবাইল দিয়ে অনলাইনে APK বানাতে:
+১) GitHub অ্যাকাউন্ট খুলুন/লগইন করুন।
+২) github.com এ গিয়ে New repository তৈরি করুন (Public বা Private)।
+৩) এই ZIP Extract করে ভেতরের MadrasaAttendanceAndroid ফোল্ডারের সব ফাইল GitHub repository-তে আপলোড করুন।
+৪) Repository-র Actions ট্যাবে যান। প্রথমবার workflow চালানোর অনুমতি চাইলে অনুমতি দিন।
+৫) “Build Madrasa Attendance APK” workflow খুলে “Run workflow” চাপুন।
+৬) কাজ শেষ হলে সফল run খুলুন; নিচে Artifacts থেকে “Madrasa-Hajira-Play-APK” ডাউনলোড করুন।
+৭) ZIP extract করে app-debug.apk ফাইলে চাপ দিয়ে Install করুন। Android অজানা উৎস থেকে ইনস্টল অনুমতি চাইলে শুধু এই ফাইল/ব্রাউজারের জন্য অনুমতি দিন।
+
+নোট:
+- APK তৈরির জন্য ইন্টারনেট ও GitHub অ্যাকাউন্ট লাগবে; APK ইনস্টল করে ব্যবহার করতে ইন্টারনেট লাগবে না।
+- শিক্ষার্থীদের প্লে জামাতের তালিকা অ্যাপের ভেতরে নিজে যোগ করতে হবে।
+- APK ইনস্টল করার আগে পুরোনো HTML অ্যাপের ডেটা JSON ব্যাকআপ নিন। ব্রাউজারের ডেটা APK-তে নিজে থেকে স্থানান্তর হবে না।
